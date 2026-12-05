@@ -89,6 +89,15 @@ Claude builds the new zip and updates `readme.txt` (with the new "Stable tag"). 
 files in `trunk/` with the new ones, `svn copy trunk tags/<new version>`, `svn add --force trunk tags`, and
 `svn commit -m "<new version>"`. Screenshots and banners change only when `assets/` is touched.
 
+## Changing only the page's words (readme.txt, no new version)
+
+WordPress.org builds the plugin's page from the `readme.txt` in the folder of the current version (`tags/<Stable tag>/`),
+so a change to the words alone goes into **both** `trunk/readme.txt` and `tags/<Stable tag>/readme.txt`. No new version,
+and sites see no update. Claude sends `visionforgex-wordpress-org-readme-<date>.zip` with those two files in place. In the
+`visionforgex-svn` folder: right-click → **SVN Update**; unzip it into the folder and choose **Replace**; right-click →
+**SVN Commit…** → message `Listing: <date>` → OK (nothing to Add: both files are already in SVN). The page shows the new
+words within minutes; search can take a day or two to catch up.
+
 ## The video
 
 WordPress.org shows a video when `readme.txt` links one. Upload `walkthrough.mp4` to the VisionForgeX YouTube channel,

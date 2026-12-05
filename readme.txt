@@ -1,6 +1,6 @@
 === VisionForgeX – Ad Management & Yield ===
 Contributors: visionforgex
-Tags: ads, ad manager, ads.txt, header bidding, adsense alternative
+Tags: ads, adsense, ads.txt, ad manager, header bidding
 Requires at least: 6.3
 Tested up to: 7.1
 Requires PHP: 7.4
@@ -8,11 +8,15 @@ Stable tag: 1.2.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Connect your site to VisionForgeX in one click: your ad tag and ads.txt lines go in place by themselves, and you manage your ads from WordPress.
+Google Ad Exchange and header bidding for WordPress: ad tag and ads.txt set up in one click, and in-content ads that never make the page jump.
 
 == Description ==
 
-VisionForgeX runs ads for publishers through Google Ad Exchange, Prebid and its own exchange. This plugin connects your WordPress site to your VisionForgeX account and does the setup for you:
+VisionForgeX runs ads for publishers through Google Ad Exchange, Prebid header bidding and its own exchange, all competing for every ad on your pages. This plugin connects your WordPress site to your VisionForgeX account and does the setup for you, from the ad tag and ads.txt to where each ad goes.
+
+**Who it is for:** blogs and content sites earning from AdSense or another ad network that want Google Ad Exchange and header bidding without editing their theme, and sites that live on Google Search and need ads that keep the page fast and steady.
+
+What the plugin does:
 
 * **Your tag on every page.** No theme editing, no copy and paste. It survives theme changes and updates.
 * **Speed plugins handled.** The tag carries the attributes WP Rocket, LiteSpeed Cache, Autoptimize, Perfmatters, SiteGround Optimizer and Cloudflare honour, so it is never delayed or combined.
@@ -34,6 +38,8 @@ VisionForgeX runs ads for publishers through Google Ad Exchange, Prebid and its 
 * **Safe by design.** Your WordPress server never calls VisionForgeX while visitors load your pages: the plugin prints your tag's address from a copy kept in WordPress (refreshed twice a day, and at once when you change something). Your visitors' browsers then load the tag from VisionForgeX's content delivery network and Google's ad scripts, which show the ads, as with any ad tag (see External services). A staging or local copy of your site stays quiet. Uninstalling puts everything back.
 
 There is no reporting in the plugin: your earnings and reports stay on your VisionForgeX dashboard, one click away.
+
+**For sites that live on Google Search,** your VisionForgeX account can also show your Search Console figures next to your revenue page by page, keep the first page a reader lands on from Google free of full-screen ads and gates, check every ad change against your Google clicks, and track Google's own page-speed numbers. These are switched on per site by VisionForgeX: https://visionforgex.com/products/seo/
 
 You need a VisionForgeX account. If you do not have one, you can sign up when you click Connect; new sites are reviewed by VisionForgeX before ads show.
 
@@ -66,6 +72,14 @@ VisionForgeX: [Terms](https://visionforgex.com/terms) · [Privacy policy](https:
 = Do I need a VisionForgeX account? =
 
 Yes. You can create one when you click Connect. New sites are reviewed before ads show, usually within a day.
+
+= Is it an AdSense alternative? Can I keep AdSense? =
+
+VisionForgeX brings Google Ad Exchange, Prebid header bidding and its own exchange to your pages, in place of running AdSense ads. Two ad setups on the same page compete for the same space, so Site tools finds AdSense code (and other ad networks') and switches it off when you click, with an undo. Your AdSense lines in ads.txt stay as they are.
+
+= Will it slow my site or hurt Core Web Vitals? =
+
+The plugin adds no call to VisionForgeX while a visitor loads a page: the tag's address comes from a copy kept in WordPress. The tag is kept off speed plugins' delay and combine lists, so it loads as it should, and each in-content spot keeps the height of its ad from the start, so the text does not jump when the ad arrives. The ads themselves still take time to load, as any ads do.
 
 = Will it remove my AdSense or other lines from ads.txt? =
 

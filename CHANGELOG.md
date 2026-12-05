@@ -1,5 +1,14 @@
 # Changelog
 
+## Listing — 5 Dec 2026 (readme.txt only, no new version)
+
+- **Found more easily on WordPress.org.** The tags lead with what people search for (`ads, adsense, ads.txt, ad manager,
+  header bidding`; WordPress.org reads only the first five, and "adsense alternative" was rarely searched); the short
+  description names Google Ad Exchange, header bidding, ads.txt and in-content ads without page jumps; the description
+  opens with who the plugin is for and points search-led sites to https://visionforgex.com/products/seo/; two new
+  questions: "Is it an AdSense alternative? Can I keep AdSense?" and "Will it slow my site or hurt Core Web Vitals?".
+  The plugin's code is unchanged, so the same readme goes into SVN's `trunk/` and `tags/1.2.3/` (docs/RELEASE-WPORG.md).
+
 ## 1.2.3 — 20 Nov 2026
 
 - **Icons in the middle of their badges.** The rule for the line of text beside a badge (`.vfx-step span`, `.vfx-pill span`)
